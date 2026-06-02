@@ -15,6 +15,7 @@ A clone-and-go React starter for five-minute prototype interviews. It has the bo
 - React Hook Form + Zod
 - Sonner toasts
 - ESLint
+- shadcn-compatible aliases via `components.json`
 
 ## Use It
 
@@ -33,6 +34,12 @@ npm run dev
 ```
 
 Then edit [src/App.tsx](src/App.tsx) and the components in [src/components/ui](src/components/ui).
+
+Optional shadcn component add:
+
+```bash
+npx shadcn@latest add dialog dropdown-menu select switch textarea
+```
 
 ## Scripts
 
