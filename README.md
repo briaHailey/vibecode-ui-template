@@ -19,6 +19,8 @@ A clone-and-go React starter for five-minute prototype interviews. It has the bo
 
 ## Use It
 
+Use Node `20.19+`, `22.13+`, or `24+`.
+
 ```bash
 npm install
 npm run dev
